@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 40%;
+            margin: 20px auto;
+        }
+
+        .form-card, .table-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            padding: 8px;
+            margin: 5px 0;
+            width: 100%;
+        }
+
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        h2{
+            text-align: center;
+            color: #333;
+        }
+
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Faculty Dashboard - Elective Management</h2>
+</header>
+
+<div class="container">
+
+    <!-- Add Subject Form -->
+    <div class="form-card">
+        <h3>Add Elective Subject</h3>
+
+        <input type="text" id="course" placeholder="Course Name">
+        <input type="text" id="semester" placeholder="Semester">
+        <input type="text" id="subjectCode" placeholder="Subject Code">
+        <input type="text" id="subjectName" placeholder="Subject Name">
+        <input type="text" id="propose" placeholder="Proposed By">
+
+        <button onclick="addSubject()">Add Subject</button>
+    </div>
+
+    <!-- Subject List -->
+    <div class="table-card1">
+        <h3>Available Subjects</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Semester</th>
+                    <th>Code</th>
+                    <th>Name</th>
+                    <th>Proposed By</th>
+                    <th>Students Selected</th>
+                    <th>Simulate Select</th>
+                </tr>
+            </thead>
+            <tbody id="subjectTable">
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
